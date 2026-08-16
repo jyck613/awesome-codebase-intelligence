@@ -34,6 +34,7 @@ A curated collection of popular GitHub repositories that help AI agents and deve
    - Foundation for code documentation
 
 ### **AI-Powered Developer Tools**
+- **[Canopy](https://canopy.8starlabs.com/)** - Visual architecture maps from GitHub repos, showing services, dependencies, ownership, cost context, and AI-ready exports.
 
 6. **[Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)** - **70K stars**
    - Interactive knowledge graphs for code exploration
